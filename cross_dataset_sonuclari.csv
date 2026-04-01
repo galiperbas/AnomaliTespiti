@@ -1,0 +1,10 @@
+Train,Test,Ortak Ozellik,F1-Score (%),Accuracy (%),Not
+NSL-KDD,NSL-KDD,41,99.98,99.98,(ayni)
+NSL-KDD,UNSW-NB15,1,-,-,Ortak ozellik yetersiz
+NSL-KDD,CICIDS-2017,0,-,-,Ortak ozellik yetersiz
+UNSW-NB15,NSL-KDD,1,-,-,Ortak ozellik yetersiz
+UNSW-NB15,UNSW-NB15,42,99.87,99.83,(ayni)
+UNSW-NB15,CICIDS-2017,0,-,-,Ortak ozellik yetersiz
+CICIDS-2017,NSL-KDD,0,-,-,Ortak ozellik yetersiz
+CICIDS-2017,UNSW-NB15,0,-,-,Ortak ozellik yetersiz
+CICIDS-2017,CICIDS-2017,77,99.92,99.97,(ayni)
